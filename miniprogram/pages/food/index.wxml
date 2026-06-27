@@ -1,0 +1,38 @@
+<!--pages/food/index.wxml-->
+<view class="container">
+  <view class="tabs">
+    <view class="tab-item {{ activeTab === 'restaurants' ? 'active' : '' }}" bindtap="switchTab" data-tab="restaurants">特色餐厅</view>
+    <view class="tab-item {{ activeTab === 'products' ? 'active' : '' }}" bindtap="switchTab" data-tab="products">农产品特产</view>
+  </view>
+  
+  <view class="restaurant-list" wx:if="{{ activeTab === 'restaurants' }}">
+    <view class="restaurant-card" wx:for="{{ restaurants }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="restaurant-img" />
+      <view class="restaurant-info">
+        <view class="restaurant-header">
+          <text class="restaurant-name">{{ item.name }}</text>
+          <text class="restaurant-rating">★ {{ item.rating }}</text>
+        </view>
+        <text class="restaurant-desc">{{ item.description }}</text>
+        <text class="restaurant-address">📍 {{ item.address }}</text>
+        <view class="restaurant-footer">
+          <text class="restaurant-price">人均 ¥{{ item.price }}</text>
+          <text class="restaurant-sales">{{ item.sales }}条评价</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="product-grid" wx:else>
+    <view class="product-card" wx:for="{{ foodProducts }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="product-img" />
+      <view class="product-info">
+        <text class="product-title">{{ item.title }}</text>
+        <text class="product-desc">{{ item.description }}</text>
+        <text class="product-price">¥{{ item.price }}</text>
+      </view>
+    </view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>

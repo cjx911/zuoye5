@@ -1,0 +1,50 @@
+<!--pages/travel/index.wxml-->
+<view class="container">
+  <view class="tabs">
+    <view class="tab-item {{ activeTab === 'routes' ? 'active' : '' }}" bindtap="switchTab" data-tab="routes">旅游线路</view>
+    <view class="tab-item {{ activeTab === 'tickets' ? 'active' : '' }}" bindtap="switchTab" data-tab="tickets">景区门票</view>
+  </view>
+  
+  <view class="route-list" wx:if="{{ activeTab === 'routes' }}">
+    <view class="route-card" wx:for="{{ routes }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="route-img" />
+      <view class="route-info">
+        <text class="route-name">{{ item.name }}</text>
+        <view class="route-meta">
+          <text class="route-duration">⏱️ {{ item.duration }}</text>
+          <text class="route-difficulty">{{ item.difficulty }}</text>
+        </view>
+        <text class="route-desc">{{ item.description }}</text>
+        <view class="route-highlights">
+          <text wx:for="{{ item.highlights }}" wx:key="*this">★ {{ item }}</text>
+        </view>
+        <view class="route-footer">
+          <text class="route-price">¥{{ item.price }}起</text>
+          <text class="route-sales">已售{{ item.sales }}人</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="ticket-list" wx:else>
+    <view class="ticket-card" wx:for="{{ tickets }}" wx:key="id">
+      <view class="ticket-left">
+        <text class="ticket-icon">🎫</text>
+      </view>
+      <view class="ticket-center">
+        <text class="ticket-name">{{ item.name }}</text>
+        <text class="ticket-desc">{{ item.description }}</text>
+        <view class="ticket-meta">
+          <text>{{ item.validity }}</text>
+          <text>{{ item.stock }}张可用</text>
+        </view>
+      </view>
+      <view class="ticket-right">
+        <text class="ticket-price">¥{{ item.price }}</text>
+        <text class="ticket-original" wx:if="{{ item.originalPrice }}">¥{{ item.originalPrice }}</text>
+      </view>
+    </view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>

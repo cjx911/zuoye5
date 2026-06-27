@@ -1,0 +1,25 @@
+{
+  "name": "wudong-tourism-platform",
+  "version": "1.0.0",
+  "description": "乌东文旅衣食住行综合服务平台",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "admin"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace=backend",
+    "web": "npm run dev --workspace=web",
+    "admin": "npm run dev --workspace=admin",
+    "install:all": "npm install && npm install --workspace=backend && npm install --workspace=web && npm install --workspace=admin"
+  },
+  "keywords": [
+    "tourism",
+    "miniprogram",
+    "vue3",
+    "nodejs"
+  ],
+  "author": "乌东文旅开发团队",
+  "license": "MIT"
+}

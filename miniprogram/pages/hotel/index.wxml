@@ -1,0 +1,34 @@
+<!--pages/hotel/index.wxml-->
+<view class="container">
+  <view class="search-bar">
+    <input placeholder="搜索民宿" class="search-input" />
+  </view>
+  
+  <view class="filter-bar">
+    <view class="filter-item {{ activeFilter === 'price' ? 'active' : '' }}" bindtap="switchFilter" data-filter="price">价格排序</view>
+    <view class="filter-item {{ activeFilter === 'rating' ? 'active' : '' }}" bindtap="switchFilter" data-filter="rating">评分</view>
+    <view class="filter-item {{ activeFilter === 'facility' ? 'active' : '' }}" bindtap="switchFilter" data-filter="facility">设施</view>
+  </view>
+  
+  <view class="hotel-list">
+    <view class="hotel-card" wx:for="{{ hotels }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="hotel-img" />
+      <view class="hotel-info">
+        <view class="hotel-header">
+          <text class="hotel-name">{{ item.name }}</text>
+          <text class="hotel-rating">★ {{ item.rating }}</text>
+        </view>
+        <text class="hotel-desc">{{ item.description }}</text>
+        <view class="hotel-facilities">
+          <text wx:for="{{ item.facilities }}" wx:key="*this" class="facility-tag">{{ item }}</text>
+        </view>
+        <view class="hotel-footer">
+          <text class="hotel-price">¥{{ item.price }}<text class="price-unit">/晚</text></text>
+          <text class="hotel-sales">已售{{ item.sales }}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>

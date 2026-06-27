@@ -1,0 +1,120 @@
+/* 全局样式 */
+:root {
+  --color-primary: #1F5FA8;
+  --color-primary-dark: #0E3D75;
+  --color-primary-light: #E8F1FB;
+  --color-secondary-orange: #E85D2F;
+  --color-secondary-green: #6B8E3D;
+  --color-secondary-gold: #D4A14B;
+  
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #595959;
+  --color-text-tertiary: #8C8C8C;
+  
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F7F8FA;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  color: var(--color-text-primary);
+  background: var(--color-bg-secondary);
+}
+
+/* 卡片样式 */
+.card {
+  background: var(--color-bg-primary);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+  transform: translateY(-2px);
+}
+
+/* 按钮样式 */
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #3B7BC5;
+}
+
+.btn-primary:active {
+  background: var(--color-primary-dark);
+}
+
+/* 文字样式 */
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.text-price {
+  color: var(--color-secondary-orange);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* 标签样式 */
+.tag {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* 间距 */
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.ml-10 { margin-left: 10px; }
+.ml-20 { margin-left: 20px; }
+.p-10 { padding: 10px; }
+.p-20 { padding: 20px; }
+
+/* 布局 */
+.flex { display: flex; }
+.flex-center { justify-content: center; align-items: center; }
+.flex-between { justify-content: space-between; }
+.flex-around { justify-content: space-around; }
+.grid { display: grid; }
+.grid-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+/* 响应式 */
+@media (max-width: 1200px) {
+  .grid-4 { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .grid-4 { grid-template-columns: 1fr; }
+}

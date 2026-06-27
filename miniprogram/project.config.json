@@ -1,0 +1,37 @@
+{
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "uglifyFileName": false,
+    "enhance": true,
+    "packNpmRelationList": [],
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    },
+    "useCompilerPlugins": false,
+    "minifyWXML": true,
+    "urlCheck": false
+  },
+  "compileType": "miniprogram",
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "appid": "wx52af9f3dd89c3497",
+  "editorSetting": {},
+  "serverDomainSettings": {
+    "request": [
+      "http://localhost:3000"
+    ],
+    "uploadFile": [
+      "http://localhost:3000"
+    ],
+    "downloadFile": [
+      "http://localhost:3000"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+/* pages/home/index.wxss */
+.container {
+  padding: 0;
+}
+
+.banner {
+  width: 100%;
+  height: 360rpx;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+}
+
+.menu-section {
+  background: white;
+  padding: 20rpx;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.menu-item {
+  width: 120rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.menu-icon {
+  width: 80rpx;
+  height: 80rpx;
+  background: #F0F7FF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  margin-bottom: 10rpx;
+}
+
+.menu-text {
+  font-size: 24rpx;
+  color: #333;
+}
+
+.section {
+  background: white;
+  margin-top: 20rpx;
+  padding: 20rpx;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.section-more {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.recommend-scroll {
+  white-space: nowrap;
+}
+
+.recommend-list {
+  display: inline-flex;
+  gap: 20rpx;
+}
+
+.recommend-card {
+  width: 220rpx;
+  background: #F8FAFC;
+  border-radius: 12rpx;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.recommend-img {
+  width: 100%;
+  height: 180rpx;
+}
+
+.recommend-title {
+  font-size: 26rpx;
+  color: #333;
+  padding: 10rpx;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recommend-price {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #E85D2F;
+  padding: 0 10rpx 10rpx;
+  display: block;
+}
+
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}

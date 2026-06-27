@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/clothing/index",
+    "pages/food/index",
+    "pages/hotel/index",
+    "pages/travel/index",
+    "pages/community/index",
+    "pages/user/index",
+    "pages/login/index",
+    "pages/register/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1F5FA8",
+    "navigationBarTitleText": "乌东文旅",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1F5FA8",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/clothing/index",
+        "text": "衣"
+      },
+      {
+        "pagePath": "pages/food/index",
+        "text": "食"
+      },
+      {
+        "pagePath": "pages/hotel/index",
+        "text": "住"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "text": "我的"
+      }
+    ]
+  }
+}

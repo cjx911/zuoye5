@@ -1,0 +1,31 @@
+<!--pages/community/index.wxml-->
+<view class="container">
+  <view class="search-bar">
+    <input placeholder="搜索游记" class="search-input" />
+  </view>
+  
+  <view class="post-list">
+    <view class="post-card" wx:for="{{ posts }}" wx:key="id">
+      <view class="post-header">
+        <view class="post-avatar"></view>
+        <view class="post-author">
+          <text class="author-name">{{ item.nickname }}</text>
+          <text class="post-time">{{ item.time }}</text>
+        </view>
+      </view>
+      <text class="post-title">{{ item.title }}</text>
+      <text class="post-content">{{ item.content }}</text>
+      <view class="post-images" wx:if="{{ item.images.length }}">
+        <image wx:for="{{ item.images }}" wx:key="index" src="{{ item }}" mode="aspectFill" class="post-img" />
+      </view>
+      <view class="post-location" wx:if="{{ item.location }}">📍 {{ item.location }}</view>
+      <view class="post-footer">
+        <text class="post-stat" bindtap="like" data-id="{{ item.id }}">❤️ {{ item.likes }}</text>
+        <text class="post-stat">💬 {{ item.comments }}</text>
+        <text class="post-stat">🔗 {{ item.shares }}</text>
+      </view>
+    </view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>

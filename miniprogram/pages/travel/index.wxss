@@ -1,0 +1,167 @@
+/* pages/travel/index.wxss */
+.container {
+  padding: 20rpx;
+}
+
+.tabs {
+  display: flex;
+  background: white;
+  border-radius: 12rpx;
+  padding: 10rpx;
+  margin-bottom: 20rpx;
+}
+
+.tab-item {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+  color: #666;
+  border-radius: 8rpx;
+}
+
+.tab-item.active {
+  background: #1F5FA8;
+  color: white;
+}
+
+.route-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.route-card {
+  background: white;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+
+.route-img {
+  width: 100%;
+  height: 300rpx;
+}
+
+.route-info {
+  padding: 20rpx;
+}
+
+.route-name {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+}
+
+.route-meta {
+  display: flex;
+  gap: 20rpx;
+  margin: 10rpx 0;
+}
+
+.route-duration, .route-difficulty {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.route-desc {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.route-highlights {
+  margin: 15rpx 0;
+}
+
+.route-highlights text {
+  font-size: 24rpx;
+  color: #E85D2F;
+  display: block;
+}
+
+.route-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.route-price {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #E85D2F;
+}
+
+.route-sales {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.ticket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.ticket-card {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 12rpx;
+  padding: 20rpx;
+}
+
+.ticket-left {
+  width: 80rpx;
+  height: 80rpx;
+  background: #1F5FA8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+}
+
+.ticket-center {
+  flex: 1;
+  padding: 0 20rpx;
+}
+
+.ticket-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+}
+
+.ticket-desc {
+  font-size: 24rpx;
+  color: #999;
+  margin: 8rpx 0;
+}
+
+.ticket-meta {
+  font-size: 22rpx;
+  color: #999;
+}
+
+.ticket-right {
+  text-align: right;
+}
+
+.ticket-price {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #E85D2F;
+  display: block;
+}
+
+.ticket-original {
+  font-size: 24rpx;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}

@@ -1,0 +1,99 @@
+<!--pages/home/index.wxml-->
+<view class="container">
+  <swiper class="banner" indicator-dots="true" autoplay="true" circular="true" interval="3000" duration="500">
+    <swiper-item wx:for="{{ banners }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="banner-img" />
+    </swiper-item>
+  </swiper>
+  
+  <view class="menu-section">
+    <view class="menu-grid">
+      <view class="menu-item" wx:for="{{ menus }}" wx:key="id" bindtap="goPage" data-item="{{ item }}">
+        <view class="menu-icon">{{ item.icon }}</view>
+        <text class="menu-text">{{ item.name }}</text>
+      </view>
+    </view>
+  </view>
+  
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">热门推荐</text>
+      <text class="section-more">更多 ›</text>
+    </view>
+    <scroll-view scroll-x="true" class="recommend-scroll">
+      <view class="recommend-list">
+        <view class="recommend-card" wx:for="{{ recommendations }}" wx:key="id">
+          <image src="{{ item.image }}" mode="aspectFill" class="recommend-img" />
+          <text class="recommend-title">{{ item.title }}</text>
+          <text class="recommend-price">¥{{ item.price }}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">非遗服饰</text>
+      <text class="section-more">更多 ›</text>
+    </view>
+    <scroll-view scroll-x="true" class="recommend-scroll">
+      <view class="recommend-list">
+        <view class="recommend-card" wx:for="{{ clothing }}" wx:key="id">
+          <image src="{{ item.image }}" mode="aspectFill" class="recommend-img" />
+          <text class="recommend-title">{{ item.title }}</text>
+          <text class="recommend-price">¥{{ item.price }}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">特色美食</text>
+      <text class="section-more">更多 ›</text>
+    </view>
+    <scroll-view scroll-x="true" class="recommend-scroll">
+      <view class="recommend-list">
+        <view class="recommend-card" wx:for="{{ food }}" wx:key="id">
+          <image src="{{ item.image }}" mode="aspectFill" class="recommend-img" />
+          <text class="recommend-title">{{ item.title }}</text>
+          <text class="recommend-price">¥{{ item.price }}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">精品民宿</text>
+      <text class="section-more">更多 ›</text>
+    </view>
+    <scroll-view scroll-x="true" class="recommend-scroll">
+      <view class="recommend-list">
+        <view class="recommend-card" wx:for="{{ hotels }}" wx:key="id">
+          <image src="{{ item.image }}" mode="aspectFill" class="recommend-img" />
+          <text class="recommend-title">{{ item.title }}</text>
+          <text class="recommend-price">¥{{ item.price }}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">旅游线路</text>
+      <text class="section-more">更多 ›</text>
+    </view>
+    <scroll-view scroll-x="true" class="recommend-scroll">
+      <view class="recommend-list">
+        <view class="recommend-card" wx:for="{{ routes }}" wx:key="id">
+          <image src="{{ item.image }}" mode="aspectFill" class="recommend-img" />
+          <text class="recommend-title">{{ item.title }}</text>
+          <text class="recommend-price">¥{{ item.price }}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>

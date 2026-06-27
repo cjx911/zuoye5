@@ -1,0 +1,32 @@
+<!--pages/clothing/index.wxml-->
+<view class="container">
+  <view class="search-bar">
+    <input placeholder="搜索服饰商品" class="search-input" />
+  </view>
+  
+  <scroll-view scroll-x="true" class="category-scroll">
+    <view class="category-list">
+      <view class="category-item {{ activeCategory === 'all' ? 'active' : '' }}" bindtap="switchCategory" data-category="all">全部</view>
+      <view class="category-item {{ activeCategory === 'silver' ? 'active' : '' }}" bindtap="switchCategory" data-category="silver">银饰</view>
+      <view class="category-item {{ activeCategory === 'embroidery' ? 'active' : '' }}" bindtap="switchCategory" data-category="embroidery">刺绣</view>
+      <view class="category-item {{ activeCategory === 'batik' ? 'active' : '' }}" bindtap="switchCategory" data-category="batik">蜡染</view>
+      <view class="category-item {{ activeCategory === 'cloth' ? 'active' : '' }}" bindtap="switchCategory" data-category="cloth">布艺</view>
+    </view>
+  </scroll-view>
+  
+  <view class="product-list">
+    <view class="product-card" wx:for="{{ products }}" wx:key="id">
+      <image src="{{ item.image }}" mode="aspectFill" class="product-img" />
+      <view class="product-info">
+        <text class="product-title">{{ item.title }}</text>
+        <text class="product-desc">{{ item.description }}</text>
+        <view class="product-footer">
+          <text class="product-price">¥{{ item.price }}</text>
+          <text class="product-sales">已售{{ item.sales }}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="safe-area-bottom"></view>
+</view>
